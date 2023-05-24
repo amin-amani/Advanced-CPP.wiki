@@ -1,5 +1,17 @@
-std::arry is like normal array
+std::arry is like regular array
 
-std::vector is array without limited capacity
- 
-std::list is linked list
+```
+std::array<int,5> data;
+``
+
+std::vector is an array without limited capacity
+
+```
+std::vector<int> data;
+```
+
+std::list is a linked list
+
+```
+std::list<int> data;
+```
